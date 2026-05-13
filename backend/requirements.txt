@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pypdf
+passlib[bcrypt]
+bcrypt==4.0.1
+pydantic[email]
+pillow
+reportlab
+python-multipart
+docx2pdf
